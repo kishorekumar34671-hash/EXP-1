@@ -4,7 +4,7 @@
 
 
 ---
-
+ 
 ## AIM
 
 a. To verify Kirchhoff's Voltage Law (KVL) for the given circuit.
